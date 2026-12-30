@@ -48,7 +48,7 @@ export default function Home() {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
         {/* Hero Card */}
         <BlurFade delay={D} className="md:col-span-6 md:row-span-2">
-          <GlowCard seed={1} className="p-6 md:p-8 h-full flex items-center gap-6">
+          <GlowCard seed={1} className="p-6 pb-16 md:p-8 h-full flex items-center gap-6">
             <div className="shrink-0">
               <Avatar className="w-28 h-28 md:w-36 md:h-36 rounded-2xl border-0 bg-gradient-to-br from-pink-400/20 to-purple-500/20">
                 <AvatarImage
