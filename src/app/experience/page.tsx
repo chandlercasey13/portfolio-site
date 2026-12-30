@@ -6,57 +6,24 @@ import { data } from "@/data/resume";
 const D = 0.06;
 
 const timeline = [
-  {
-    org: "Georgia Institute of Technology",
-    role: "M.S. Computer Science — Computing Systems",
-    date: "2026 — May 2028",
-    description: "",
-  },
-  {
-    org: "Southwestern Enterprises Contracting",
-    role: "Full Stack Engineer",
-    date: "Oct 2025 — Present",
-    description:
-      "As a Full Stack Engineer, I architected a Node.js orchestration layer with a React GUI for an AI-assisted Astro website editor, integrating Claude Code and visual element selection to shorten client first design iterations from 7 days to 4 days. I built a Core Web Vitals optimization service for Astro sites, using Node.js and Claude Code to audit LCP, CLS, and load-performance issues, apply targeted source fixes, and reduce tuning time by 50%. I also created a React workflow dashboard for Astro site delivery, improving process visibility and standardizing project progression from intake to publishing.",
-  },
   ...data.work.map((w) => ({
     org: w.company,
     role: w.title,
-    date: `${w.start} — ${w.end}`,
+    date: `${w.start} - ${w.end}`,
     description: w.description,
   })),
   {
     org: "Western Governors University",
     role: "B.S. Computer Science",
-    date: "Aug 2024 — May 2026",
+    date: "Aug 2024 - May 2026",
     description: "",
   },
   {
     org: "General Assembly",
-    role: "Software Engineering Apprentice",
-    date: "May 2024 — Aug 2024",
+    role: "Software Engineering Bootcamp",
+    date: "May 2024 - Aug 2024",
     description:
-      "480 hours of hands-on coding bootcamp training in full-stack development.",
-  },
-  {
-    org: "Hotel McCoy",
-    role: "Maintenance Manager",
-    date: "Jan 2023 — May 2024",
-    description:
-      "Managed maintenance operations, vendor coordination, and issue resolution across a customer-facing hospitality environment.",
-  },
-  {
-    org: "BH",
-    role: "Maintenance Technician",
-    date: "Jan 2022 — Dec 2023",
-    description:
-      "Performed preventative maintenance, repairs, and service requests across residential property units.",
-  },
-  {
-    org: "University of North Texas",
-    role: "General Coursework",
-    date: "2018 — 2020",
-    description: "",
+      "420 hours of hands-on training in full-stack development.",
   },
 ];
 

@@ -18,7 +18,7 @@ const SKILL_ICONS = [
   { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
   { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" },
   { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" },
-  { name: "AWS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" },
+  { name: "AWS", icon: "/aws.svg" },
   { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain.svg" },
   { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" },
 ];
@@ -63,7 +63,7 @@ export default function Home() {
             </div>
             <div className="space-y-2 min-w-0">
               <span className="text-[10px] font-medium text-muted-foreground tracking-[0.2em] uppercase">
-                Full Stack Engineer @ SW Enterprises
+                Software Engineer @ TranscriptFetch
               </span>
               <h1 className="text-3xl md:text-4xl font-display font-bold leading-tight">
                 Chandler
@@ -86,12 +86,12 @@ export default function Home() {
             <Marquee
               items={[
                 "FEATURED",
-                "EasyBank",
-                "Condensed",
+                "TranscriptFetch",
+                "Audio Transcription",
                 "LATEST WORK AND",
                 "FEATURED",
-                "Pump.Fun GraphQL",
-                "Chatter",
+                "EasyBank",
+                "Condensed",
               ]}
             />
           </GlowCard>
@@ -248,12 +248,12 @@ export default function Home() {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
         <BlurFade delay={D * 8} className="md:col-span-2">
           <GlowCard seed={8} className="px-6 py-1.5 h-full flex items-center justify-center">
-            <StatCounter value={2} suffix="+" label="YEARS" sublabel="EXPERIENCE" />
+            <StatCounter value={2} suffix="" label="YEARS" sublabel="EXPERIENCE" />
           </GlowCard>
         </BlurFade>
         <BlurFade delay={D * 9} className="md:col-span-2">
           <GlowCard seed={9} className="px-6 py-1.5 h-full flex items-center justify-center">
-            <StatCounter value={4} prefix="+" suffix="" label="PROJECTS" sublabel="COMPLETED" />
+            <StatCounter value={data.projects.length} prefix="" suffix="" label="PROJECTS" sublabel="COMPLETED" />
           </GlowCard>
         </BlurFade>
         <BlurFade delay={D * 10} className="md:col-span-2">

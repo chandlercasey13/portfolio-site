@@ -3,34 +3,37 @@ import { Icons } from "@/components/icons";
 export const data = {
   name: "Chandler Casey",
   initials: "CC",
-  url: "",
+  url: "https://chandlercasey.pages.dev",
   location: "College Station-Bryan Area, Texas",
   locationLink: "",
   description:
-    "Full-stack software engineer focused on React, TypeScript, Node.js, AWS, and backend automation systems.",
+    "Software engineer who builds and runs AI in production: LLM agents, MCP tools and a self-hosted speech model.",
   summary:
-    "I build production web applications, internal tools, data workflows, and cloud services that reduce manual work and improve operational efficiency. My experience includes AI-assisted development tooling, client-facing web applications, deployment automation, lead enrichment pipelines, fraud visibility features, and admin portals for managing users, permissions, and client data. My current focus is full-stack AI tooling, product engineering, and software systems that combine practical user interfaces with reliable backend workflows.",
+    "I build and run software that people use every day. At TranscriptFetch, my own product, I designed a transcript API and MCP server that handle about 20,000 requests a week, and AI agents that watch the live service. At Kent Moore Cabinets I ship internal tools in C#/.NET to about 700 factory workers. Before that I built an AI-assisted website editor and one-click deploys for South Western Enterprises.",
   avatarUrl: "/avatar.png",
   skills: [
-    "Node.js",
-    "Typescript",
+    "Python",
+    "TypeScript",
     "React",
     "Next.js",
-    "Python",
-    "Amazon Web Services",
-    "Cloud Computing",
-    "Golang",
+    "Node.js",
+    "FastAPI",
+    "C# / .NET",
+    "Go",
     "PostgreSQL",
+    "SQL Server",
+    "Redis",
     "MongoDB",
-    "React Native",
-    "GraphQL",
+    "LLM agents",
+    "MCP",
+    "RAG",
+    "LangChain",
+    "Evals",
+    "PyTorch",
+    "Amazon Web Services",
+    "Docker",
     "Linux",
-    "Flask",
-    "TailwindCSS",
-    "Zustand",
-    "TanStack Query",
-    "Shadcn UI",
-    "Firebase",
+    "CI/CD",
     "Java",
     "Spring Boot",
   ],
@@ -72,17 +75,6 @@ export const data = {
 
   education: [
     {
-      company: "Georgia Institute of Technology",
-      href: "#",
-      badges: [],
-      location: "Remote",
-      title: "Master of Science, Computer Science",
-      logoUrl: "",
-      start: "2026",
-      end: "May 2028",
-      description: "Specialization in Computing Systems.",
-    },
-    {
       company: "Western Governors University",
       href: "#",
       badges: [],
@@ -97,16 +89,52 @@ export const data = {
   ],
   work: [
     {
+      company: "TranscriptFetch",
+      href: "#",
+      badges: [],
+      location: "College Station, TX",
+      title: "Founder / Software Engineer",
+      logoUrl: "",
+      start: "Jun 2026",
+      end: "Present",
+      description:
+        "I designed and run a transcript REST API and MCP server (TypeScript/Next.js, Python/FastAPI, PostgreSQL) that handle about 20,000 requests a week, a third of them from AI assistants. I built six AI agents that watch the live service for errors, support messages and billing issues, fine-tuned a self-hosted Whisper model that cut invented text from 89 to 1 of 97 test clips, and cut release checks from about 10 minutes to 1.5.",
+    },
+    {
+      company: "Kent Moore Cabinets",
+      href: "#",
+      badges: [],
+      location: "Bryan, TX",
+      title: "Full Stack Engineer",
+      logoUrl: "",
+      start: "Jun 2026",
+      end: "Present",
+      description:
+        "I ship internal tools in C#/.NET 8 to about 700 factory workers, including a live tracking cache that cut database server computation by 90%. I also created the shared packages for the company's web apps: a design system, a drop-in AI assistant panel and single sign-on.",
+    },
+    {
+      company: "South Western Enterprises",
+      href: "#",
+      badges: [],
+      location: "Remote",
+      title: "Full Stack Engineer, Contract",
+      logoUrl: "",
+      start: "Dec 2025",
+      end: "May 2026",
+      description:
+        "I built an AI-assisted website editor with Claude Code, React and Node.js that cut client design rounds from 7 days to 4, and a one-click deploy that took server deploys from over 2 hours to under 15 minutes. I gathered requirements directly with clients and took their sites from build through launch and support.",
+    },
+    {
       company: "Fufild",
       href: "#",
       badges: [],
       location: "Remote",
-      title: "Software Engineering Intern",
+      title: "Full Stack Engineering Co-op",
       logoUrl: "/fufild.svg",
-      start: "Jan",
+      start: "Jan 2025",
       end: "Jun 2025",
       description:
-        "As a Software Engineering Intern, I worked on backend systems that improved data processing, platform security, and operational efficiency. I developed tools using Golang and concurrent programming to automate data extraction, and contributed to systems that enhanced cross-platform tracking and backend performance. I also worked with TypeScript and Next.js to support internal tooling and ensure seamless integration within a modern SaaS environment.",
+        "I built a Go data pipeline for an internal sales analytics tool that cut manual data entry by over 70%, and developed REST APIs with TypeScript and Node.js across multiple services, with role-based access controls.",
     },
   ],
   certifications: [
@@ -117,7 +145,7 @@ export const data = {
       location: "Remote",
       title: "Amazon Web Services",
       logoUrl: "/aws.svg",
-      start: "2025",
+      start: "",
       end: "",
       description:
         "Validates proficiency in developing, deploying, and debugging cloud-based applications on AWS.",
@@ -173,17 +201,17 @@ export const data = {
   ],
   projects: [
     {
-      title: "EasyBank",
-      href: "https://easybankfinance.com",
+      title: "TranscriptFetch",
+      href: "https://transcriptfetch.com",
       dates: "2026",
       active: true,
       description:
-        "A comprehensive banking application featuring card management and loan services. Built with Spring Boot and Spring Security to ensure secure authentication and authorization for financial transactions.",
-      technologies: ["Java", "Spring Boot", "Spring Security", "ECS Fargate", "AWS RDS"],
+        "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels. A public REST API and MCP server with sign-in, billing and a dashboard.",
+      technologies: ["TypeScript", "Next.js", "Python", "FastAPI", "PostgreSQL", "MCP"],
       links: [
         {
           type: "Website",
-          href: "https://easybankfinance.com",
+          href: "https://transcriptfetch.com",
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -191,12 +219,48 @@ export const data = {
       video: "",
     },
     {
-      title: "Condensed",
-      href: "",
+      title: "Audio Transcription Service",
+      href: "https://github.com/chandlercasey13/Audio-Transcribe-Server",
       dates: "2025",
       active: true,
       description:
-        "An AI-powered Chrome extension that generates concise summaries of webpage content. It enables users to quickly grasp key points of articles, blogs, and documents directly in the browser, enhancing productivity and efficiency.",
+        "Audio uploads to S3, jobs queue in SQS, and a Python worker runs Whisper in Docker on ECS Fargate. Results go to PostgreSQL on RDS, and GitHub Actions deploys it.",
+      technologies: ["C# / .NET", "Python", "Whisper", "ECS Fargate", "SQS", "AWS RDS"],
+      links: [
+        {
+          type: "Code",
+          href: "https://github.com/chandlercasey13/Audio-Transcribe-Server",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
+      title: "EasyBank",
+      href: "https://github.com/chandlercasey13/EasyBank",
+      dates: "2026",
+      active: true,
+      description:
+        "A demo banking app with card management and loan services. Built with Spring Boot and Spring Security for secure sign-in and access control.",
+      technologies: ["Java", "Spring Boot", "Spring Security", "ECS Fargate", "AWS RDS"],
+      links: [
+        {
+          type: "Code",
+          href: "https://github.com/chandlercasey13/EasyBank",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
+      title: "Condensed",
+      href: "https://chromewebstore.google.com/detail/condensed/bgkmnbolcblkeblallpkpofpfenciika",
+      dates: "2025",
+      active: true,
+      description:
+        "An AI-powered Chrome extension that writes short summaries of articles, blogs and documents right in the browser.",
       technologies: ["TypeScript", "React", "Redis", "AWS"],
       links: [
         {
@@ -210,35 +274,17 @@ export const data = {
     },
     {
       title: "Pump.Fun GraphQL API",
-      href: "",
+      href: "https://github.com/chandlercasey13/pumpfungraduatecoins",
       dates: "2024",
       active: true,
       description:
-        "A GraphQL endpoint designed for PumpFun Coins, providing users with advanced coin analytics. Features include retrieving sniper data, bundling statistics, and other key metrics to help users make informed decisions quickly and efficiently.",
+        "A GraphQL API with live analytics for newly launched coins, fed over WebSockets.",
       technologies: ["Golang", "TypeScript", "GraphQL", "WebSockets"],
       links: [
         {
-          type: "Website",
-          href: "https://pumpfun-graduated-430c947ecf6a.herokuapp.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "",
-    },
-    {
-      title: "Chatter",
-      href: "https://chatter-messaging.netlify.app/",
-      dates: "2024",
-      active: true,
-      description:
-        "Chatter is a dynamic chat app built with React, Node.js, and Tailwind CSS. It offers real-time messaging and an intuitive interface for seamless conversations.",
-      technologies: ["React", "Redux", "Node.js", "AWS S3", "TailwindCSS", "WebSockets"],
-      links: [
-        {
-          type: "Website",
-          href: "https://chatter-messaging.netlify.app/",
-          icon: <Icons.globe className="size-3" />,
+          type: "Code",
+          href: "https://github.com/chandlercasey13/pumpfungraduatecoins",
+          icon: <Icons.github className="size-3" />,
         },
       ],
       image: "",

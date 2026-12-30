@@ -37,16 +37,10 @@ export default function AboutPage() {
         </BlurFade>
         <div className="space-y-4">
           {[
-            {
-              company: "Southwestern Enterprises Contracting",
-              title: "Full Stack Engineer",
-              start: "Oct 2025",
-              end: "Present",
-            },
             ...data.work,
             {
               company: "General Assembly",
-              title: "Software Engineering Apprentice",
+              title: "Software Engineering Bootcamp",
               start: "May 2024",
               end: "Aug 2024",
             },
@@ -59,7 +53,7 @@ export default function AboutPage() {
                     <p className="text-sm text-muted-foreground">{w.title}</p>
                   </div>
                   <span className="text-xs text-muted-foreground/60 font-mono shrink-0">
-                    {w.start} — {w.end}
+                    {w.start} - {w.end}
                   </span>
                 </div>
               </div>
@@ -80,7 +74,7 @@ export default function AboutPage() {
                 <h3 className="text-base font-semibold">{edu.company}</h3>
                 <p className="text-sm text-muted-foreground">{edu.title}</p>
                 <p className="text-xs text-muted-foreground/60 mt-1">
-                  {edu.start} — {edu.end}
+                  {edu.start} - {edu.end}
                 </p>
               </div>
             </BlurFade>
@@ -115,7 +109,7 @@ export default function AboutPage() {
               <div className="bento-card p-6 h-full">
                 <h3 className="text-base font-semibold">{cert.company}</h3>
                 <p className="text-sm text-muted-foreground">{cert.title}</p>
-                <p className="text-xs text-muted-foreground/60 mt-1">{cert.start}</p>
+                {cert.start && <p className="text-xs text-muted-foreground/60 mt-1">{cert.start}</p>}
               </div>
             </BlurFade>
           ))}
