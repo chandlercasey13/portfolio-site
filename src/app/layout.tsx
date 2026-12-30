@@ -27,17 +27,18 @@ const fontSignature = Dancing_Script({
 export const metadata: Metadata = {
   metadataBase: new URL(data.url),
   title: {
-    default: data.name,
+    default: `${data.name}, Software Engineer`,
     template: `%s | ${data.name}`,
   },
   description: data.description,
   openGraph: {
-    title: `${data.name}`,
+    title: `${data.name}, Software Engineer`,
     description: data.description,
     url: data.url,
     siteName: `${data.name}`,
     locale: "en_US",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 627, alt: data.name }],
   },
   robots: {
     index: true,
@@ -53,6 +54,7 @@ export const metadata: Metadata = {
   twitter: {
     title: `${data.name}`,
     card: "summary_large_image",
+    images: ["/og.png"],
   },
   verification: {
     google: "",
